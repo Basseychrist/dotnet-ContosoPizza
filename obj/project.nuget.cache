@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "voLnA/qInLA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jlink\\OneDrive - BYU-Pathway Worldwide\\Desktop\\ContosoPizza\\ContosoPizza.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jlink\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.1\\microsoft.aspnetcore.openapi.10.0.1.nupkg.sha512",
+    "C:\\Users\\jlink\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
